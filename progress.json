@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:48:29.192Z",
+  "generated_at": "2026-12-01T17:51:16.462Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -513,6 +513,19 @@
       "path": "math/0073-standard-error-and-the-sampling-distribution-of-an-estimator",
       "first_solved_at": "2026-12-01T17:48:27.706Z",
       "last_pushed_at": "2026-12-01T17:48:27.706Z"
+    },
+    "intuition:whos-to-blame": {
+      "kind": "intuition",
+      "id": "whos-to-blame",
+      "title": "Who’s to blame",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/whos-to-blame",
+      "path": "intuition/whos-to-blame-who-s-to-blame",
+      "first_solved_at": "2026-12-01T17:51:15.534Z",
+      "last_pushed_at": "2026-12-01T17:51:15.534Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }

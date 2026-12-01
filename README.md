@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**43** solved · 0 problems · 20 labs · 23 math · 0 intuition
+**44** solved · 0 problems · 20 labs · 23 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -60,6 +60,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Weisfeiler-Lehman Test and What Message Passing Cannot Distinguish](https://www.deep-ml.com/math-problems/192) | medium | 2026-11-22 | [solution](math/0192-the-weisfeiler-lehman-test-and-what-message-passing-cannot-distinguish) |
 | [Word2Vec Negative Sampling Objective](https://www.deep-ml.com/math-problems/147) | medium | 2026-11-22 | [solution](math/0147-word2vec-negative-sampling-objective) |
 | [Probabilistic Models](https://www.deep-ml.com/math-problems/29) | hard | 2026-11-03 | [solution](math/0029-probabilistic-models) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-01 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 
 ---
 
