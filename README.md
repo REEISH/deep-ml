@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 0 problems · 20 labs · 22 math
+**43** solved · 0 problems · 20 labs · 23 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -42,6 +42,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Class Imbalance and Proper Scoring](https://www.deep-ml.com/math-problems/44) | easy | 2026-11-03 | [solution](math/0044-class-imbalance-and-proper-scoring) |
 | [Measuring Continual Learners: The Accuracy Matrix, BWT and FWT](https://www.deep-ml.com/math-problems/266) | easy | 2026-11-04 | [solution](math/0266-measuring-continual-learners-the-accuracy-matrix-bwt-and-fwt) |
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-10-27 | [solution](math/0043-model-selection-cv-aic-and-bic) |
+| [Standard Error and the Sampling Distribution of an Estimator](https://www.deep-ml.com/math-problems/73) | easy | 2026-12-01 | [solution](math/0073-standard-error-and-the-sampling-distribution-of-an-estimator) |
 | [Three Scenarios: Task-, Domain- and Class-Incremental Learning](https://www.deep-ml.com/math-problems/271) | easy | 2026-11-04 | [solution](math/0271-three-scenarios-task-domain-and-class-incremental-learning) |
 | [AUC as the Probability of Ranking a Positive Above a Negative](https://www.deep-ml.com/math-problems/128) | medium | 2026-11-22 | [solution](math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-10-27 | [solution](math/0039-bias-variance-decomposition) |
