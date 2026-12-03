@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:41:11.570Z",
+  "generated_at": "2026-12-03T06:40:26.152Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -548,6 +548,17 @@
       "path": "math/0267-replay-budgets-reservoirs-rings-and-the-mixing-fraction",
       "first_solved_at": "2026-12-03T05:41:10.563Z",
       "last_pushed_at": "2026-12-03T05:41:10.563Z"
+    },
+    "math:270": {
+      "kind": "math",
+      "id": "270",
+      "title": "Loss of Plasticity: Dormant Units and Continual Backprop",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/270",
+      "path": "math/0270-loss-of-plasticity-dormant-units-and-continual-backprop",
+      "first_solved_at": "2026-12-03T06:40:25.360Z",
+      "last_pushed_at": "2026-12-03T06:40:25.360Z"
     }
   }
 }

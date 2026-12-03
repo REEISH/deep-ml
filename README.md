@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**46** solved · 0 problems · 20 labs · 25 math · 1 intuition
+**47** solved · 0 problems · 20 labs · 26 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -49,6 +49,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Elastic Weight Consolidation: A Fisher-Weighted Leash](https://www.deep-ml.com/math-problems/265) | medium | 2026-12-03 | [solution](math/0265-elastic-weight-consolidation-a-fisher-weighted-leash) |
 | [Link Prediction: Scoring, Negative Sampling and Ranking Metrics](https://www.deep-ml.com/math-problems/194) | medium | 2026-11-22 | [solution](math/0194-link-prediction-scoring-negative-sampling-and-ranking-metrics) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-10-26 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
+| [Loss of Plasticity: Dormant Units and Continual Backprop](https://www.deep-ml.com/math-problems/270) | medium | 2026-12-03 | [solution](math/0270-loss-of-plasticity-dormant-units-and-continual-backprop) |
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-11-08 | [solution](math/0042-margins-and-soft-margin-svms) |
 | [Over-Smoothing: Message Passing as a Low-Pass Filter](https://www.deep-ml.com/math-problems/191) | medium | 2026-11-22 | [solution](math/0191-over-smoothing-message-passing-as-a-low-pass-filter) |
 | [PPO Clipped Surrogate Objective](https://www.deep-ml.com/math-problems/53) | medium | 2026-11-08 | [solution](math/0053-ppo-clipped-surrogate-objective) |
