@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:19:04.213Z",
+  "generated_at": "2026-12-03T16:21:37.153Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -570,6 +570,17 @@
       "path": "math/0051-bradley-terry-preference-model",
       "first_solved_at": "2026-12-03T16:19:02.580Z",
       "last_pushed_at": "2026-12-03T16:19:02.580Z"
+    },
+    "math:52": {
+      "kind": "math",
+      "id": "52",
+      "title": "DPO as Closed-Form KL-Constrained RL",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/52",
+      "path": "math/0052-dpo-as-closed-form-kl-constrained-rl",
+      "first_solved_at": "2026-12-03T16:21:36.140Z",
+      "last_pushed_at": "2026-12-03T16:21:36.140Z"
     }
   }
 }
