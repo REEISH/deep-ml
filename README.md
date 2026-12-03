@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**47** solved · 0 problems · 20 labs · 26 math · 1 intuition
+**48** solved · 0 problems · 20 labs · 27 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Three Scenarios: Task-, Domain- and Class-Incremental Learning](https://www.deep-ml.com/math-problems/271) | easy | 2026-11-04 | [solution](math/0271-three-scenarios-task-domain-and-class-incremental-learning) |
 | [AUC as the Probability of Ranking a Positive Above a Negative](https://www.deep-ml.com/math-problems/128) | medium | 2026-11-22 | [solution](math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-10-27 | [solution](math/0039-bias-variance-decomposition) |
+| [Bradley-Terry Preference Model](https://www.deep-ml.com/math-problems/51) | medium | 2026-12-03 | [solution](math/0051-bradley-terry-preference-model) |
 | [Elastic Weight Consolidation: A Fisher-Weighted Leash](https://www.deep-ml.com/math-problems/265) | medium | 2026-12-03 | [solution](math/0265-elastic-weight-consolidation-a-fisher-weighted-leash) |
 | [Link Prediction: Scoring, Negative Sampling and Ranking Metrics](https://www.deep-ml.com/math-problems/194) | medium | 2026-11-22 | [solution](math/0194-link-prediction-scoring-negative-sampling-and-ranking-metrics) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-10-26 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |

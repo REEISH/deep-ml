@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:40:26.152Z",
+  "generated_at": "2026-12-03T16:19:04.213Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -559,6 +559,17 @@
       "path": "math/0270-loss-of-plasticity-dormant-units-and-continual-backprop",
       "first_solved_at": "2026-12-03T06:40:25.360Z",
       "last_pushed_at": "2026-12-03T06:40:25.360Z"
+    },
+    "math:51": {
+      "kind": "math",
+      "id": "51",
+      "title": "Bradley-Terry Preference Model",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/51",
+      "path": "math/0051-bradley-terry-preference-model",
+      "first_solved_at": "2026-12-03T16:19:02.580Z",
+      "last_pushed_at": "2026-12-03T16:19:02.580Z"
     }
   }
 }
