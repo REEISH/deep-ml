@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:31:47.799Z",
+  "generated_at": "2026-12-03T05:41:11.570Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -537,6 +537,17 @@
       "path": "math/0265-elastic-weight-consolidation-a-fisher-weighted-leash",
       "first_solved_at": "2026-12-03T05:31:46.745Z",
       "last_pushed_at": "2026-12-03T05:31:46.745Z"
+    },
+    "math:267": {
+      "kind": "math",
+      "id": "267",
+      "title": "Replay Budgets: Reservoirs, Rings and the Mixing Fraction",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/267",
+      "path": "math/0267-replay-budgets-reservoirs-rings-and-the-mixing-fraction",
+      "first_solved_at": "2026-12-03T05:41:10.563Z",
+      "last_pushed_at": "2026-12-03T05:41:10.563Z"
     }
   }
 }
