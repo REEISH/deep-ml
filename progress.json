@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:21:37.153Z",
+  "generated_at": "2026-12-04T05:56:33.168Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -581,6 +581,17 @@
       "path": "math/0052-dpo-as-closed-form-kl-constrained-rl",
       "first_solved_at": "2026-12-03T16:21:36.140Z",
       "last_pushed_at": "2026-12-03T16:21:36.140Z"
+    },
+    "math:261": {
+      "kind": "math",
+      "id": "261",
+      "title": "Model Soups and Mixture Search: Averaging Checkpoints That Share a Start",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/261",
+      "path": "math/0261-model-soups-and-mixture-search-averaging-checkpoints-that-share-a-start",
+      "first_solved_at": "2026-12-04T05:56:32.125Z",
+      "last_pushed_at": "2026-12-04T05:56:32.125Z"
     }
   }
 }
