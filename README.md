@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**53** solved · 0 problems · 20 labs · 32 math · 1 intuition
+**54** solved · 0 problems · 20 labs · 33 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -63,6 +63,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-11-03 | [solution](math/0027-statistical-inference) |
 | [The EM Algorithm](https://www.deep-ml.com/math-problems/41) | medium | 2026-11-03 | [solution](math/0041-the-em-algorithm) |
 | [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-11-06 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
+| [The Gaussian Mechanism for (ε, δ)-Differential Privacy](https://www.deep-ml.com/math-problems/71) | medium | 2026-12-04 | [solution](math/0071-the-gaussian-mechanism-for-differential-privacy) |
 | [The Graph Laplacian, Its Eigenvectors and Spectral Clustering](https://www.deep-ml.com/math-problems/189) | medium | 2026-11-04 | [solution](math/0189-the-graph-laplacian-its-eigenvectors-and-spectral-clustering) |
 | [The Weisfeiler-Lehman Test and What Message Passing Cannot Distinguish](https://www.deep-ml.com/math-problems/192) | medium | 2026-11-22 | [solution](math/0192-the-weisfeiler-lehman-test-and-what-message-passing-cannot-distinguish) |
 | [Word2Vec Negative Sampling Objective](https://www.deep-ml.com/math-problems/147) | medium | 2026-11-22 | [solution](math/0147-word2vec-negative-sampling-objective) |

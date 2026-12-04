@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:06:49.848Z",
+  "generated_at": "2026-12-04T17:48:24.951Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -625,6 +625,17 @@
       "path": "math/0069-quantized-kv-scale-zero-point-and-extra-bytes",
       "first_solved_at": "2026-12-04T12:06:48.993Z",
       "last_pushed_at": "2026-12-04T12:06:48.993Z"
+    },
+    "math:71": {
+      "kind": "math",
+      "id": "71",
+      "title": "The Gaussian Mechanism for (ε, δ)-Differential Privacy",
+      "difficulty": "medium",
+      "category": "AI Safety",
+      "url": "https://www.deep-ml.com/math-problems/71",
+      "path": "math/0071-the-gaussian-mechanism-for-differential-privacy",
+      "first_solved_at": "2026-12-04T17:48:24.142Z",
+      "last_pushed_at": "2026-12-04T17:48:24.142Z"
     }
   }
 }
