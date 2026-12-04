@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:56:33.168Z",
+  "generated_at": "2026-12-04T06:22:51.981Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -592,6 +592,17 @@
       "path": "math/0261-model-soups-and-mixture-search-averaging-checkpoints-that-share-a-start",
       "first_solved_at": "2026-12-04T05:56:32.125Z",
       "last_pushed_at": "2026-12-04T05:56:32.125Z"
+    },
+    "math:154": {
+      "kind": "math",
+      "id": "154",
+      "title": "LoRA Parameter and Compute Arithmetic",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/154",
+      "path": "math/0154-lora-parameter-and-compute-arithmetic",
+      "first_solved_at": "2026-12-04T06:22:51.167Z",
+      "last_pushed_at": "2026-12-04T06:22:51.167Z"
     }
   }
 }
