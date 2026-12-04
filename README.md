@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**51** solved · 0 problems · 20 labs · 30 math · 1 intuition
+**52** solved · 0 problems · 20 labs · 31 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -67,6 +67,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Word2Vec Negative Sampling Objective](https://www.deep-ml.com/math-problems/147) | medium | 2026-11-22 | [solution](math/0147-word2vec-negative-sampling-objective) |
 | [DPO as Closed-Form KL-Constrained RL](https://www.deep-ml.com/math-problems/52) | hard | 2026-12-03 | [solution](math/0052-dpo-as-closed-form-kl-constrained-rl) |
 | [Probabilistic Models](https://www.deep-ml.com/math-problems/29) | hard | 2026-11-03 | [solution](math/0029-probabilistic-models) |
+| [Sparse Memory Finetuning: Update Only the Slots the New Data Uses](https://www.deep-ml.com/math-problems/272) | hard | 2026-12-04 | [solution](math/0272-sparse-memory-finetuning-update-only-the-slots-the-new-data-uses) |
 
 ## Intuition
 

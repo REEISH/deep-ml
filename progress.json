@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:22:51.981Z",
+  "generated_at": "2026-12-04T07:05:56.286Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -603,6 +603,17 @@
       "path": "math/0154-lora-parameter-and-compute-arithmetic",
       "first_solved_at": "2026-12-04T06:22:51.167Z",
       "last_pushed_at": "2026-12-04T06:22:51.167Z"
+    },
+    "math:272": {
+      "kind": "math",
+      "id": "272",
+      "title": "Sparse Memory Finetuning: Update Only the Slots the New Data Uses",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/272",
+      "path": "math/0272-sparse-memory-finetuning-update-only-the-slots-the-new-data-uses",
+      "first_solved_at": "2026-12-04T07:05:55.417Z",
+      "last_pushed_at": "2026-12-04T07:05:55.417Z"
     }
   }
 }
