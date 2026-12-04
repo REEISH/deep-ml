@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**52** solved · 0 problems · 20 labs · 31 math · 1 intuition
+**53** solved · 0 problems · 20 labs · 32 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -56,6 +56,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Model Soups and Mixture Search: Averaging Checkpoints That Share a Start](https://www.deep-ml.com/math-problems/261) | medium | 2026-12-04 | [solution](math/0261-model-soups-and-mixture-search-averaging-checkpoints-that-share-a-start) |
 | [Over-Smoothing: Message Passing as a Low-Pass Filter](https://www.deep-ml.com/math-problems/191) | medium | 2026-11-22 | [solution](math/0191-over-smoothing-message-passing-as-a-low-pass-filter) |
 | [PPO Clipped Surrogate Objective](https://www.deep-ml.com/math-problems/53) | medium | 2026-11-08 | [solution](math/0053-ppo-clipped-surrogate-objective) |
+| [Quantized KV: Scale, Zero-Point, and Extra Bytes](https://www.deep-ml.com/math-problems/69) | medium | 2026-12-04 | [solution](math/0069-quantized-kv-scale-zero-point-and-extra-bytes) |
 | [Random Walks, PageRank and the Stationary Distribution](https://www.deep-ml.com/math-problems/188) | medium | 2026-11-04 | [solution](math/0188-random-walks-pagerank-and-the-stationary-distribution) |
 | [Replay Budgets: Reservoirs, Rings and the Mixing Fraction](https://www.deep-ml.com/math-problems/267) | medium | 2026-12-03 | [solution](math/0267-replay-budgets-reservoirs-rings-and-the-mixing-fraction) |
 | [Roofline: Time is the Max of Bytes/BW and FLOPs/Peak](https://www.deep-ml.com/math-problems/64) | medium | 2026-11-08 | [solution](math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak) |

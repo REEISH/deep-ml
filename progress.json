@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:05:56.286Z",
+  "generated_at": "2026-12-04T12:06:49.848Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -614,6 +614,17 @@
       "path": "math/0272-sparse-memory-finetuning-update-only-the-slots-the-new-data-uses",
       "first_solved_at": "2026-12-04T07:05:55.417Z",
       "last_pushed_at": "2026-12-04T07:05:55.417Z"
+    },
+    "math:69": {
+      "kind": "math",
+      "id": "69",
+      "title": "Quantized KV: Scale, Zero-Point, and Extra Bytes",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/69",
+      "path": "math/0069-quantized-kv-scale-zero-point-and-extra-bytes",
+      "first_solved_at": "2026-12-04T12:06:48.993Z",
+      "last_pushed_at": "2026-12-04T12:06:48.993Z"
     }
   }
 }
