@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:48:24.951Z",
+  "generated_at": "2026-12-05T05:07:53.490Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -636,6 +636,17 @@
       "path": "math/0071-the-gaussian-mechanism-for-differential-privacy",
       "first_solved_at": "2026-12-04T17:48:24.142Z",
       "last_pushed_at": "2026-12-04T17:48:24.142Z"
+    },
+    "math:118": {
+      "kind": "math",
+      "id": "118",
+      "title": "Interpolation and Double Descent",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/118",
+      "path": "math/0118-interpolation-and-double-descent",
+      "first_solved_at": "2026-12-05T05:07:52.768Z",
+      "last_pushed_at": "2026-12-05T05:07:52.768Z"
     }
   }
 }
