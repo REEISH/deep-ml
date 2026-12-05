@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:53:01.506Z",
+  "generated_at": "2026-12-05T15:18:11.150Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -660,6 +660,19 @@
       "last_pushed_at": "2026-12-05T14:53:00.340Z",
       "language": "python",
       "lines": 68
+    },
+    "lab:29": {
+      "kind": "lab",
+      "id": "29",
+      "title": "Fine-Tune DistilGPT2 on TinyStories",
+      "difficulty": "hard",
+      "category": "LLM Fine-Tuning",
+      "url": "https://www.deep-ml.com/labs/29",
+      "path": "labs/0029-fine-tune-distilgpt2-on-tinystories",
+      "first_solved_at": "2026-12-05T15:18:10.192Z",
+      "last_pushed_at": "2026-12-05T15:18:10.192Z",
+      "language": "python",
+      "lines": 216
     }
   }
 }
