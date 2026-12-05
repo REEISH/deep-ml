@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:07:53.490Z",
+  "generated_at": "2026-12-05T14:53:01.506Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -647,6 +647,19 @@
       "path": "math/0118-interpolation-and-double-descent",
       "first_solved_at": "2026-12-05T05:07:52.768Z",
       "last_pushed_at": "2026-12-05T05:07:52.768Z"
+    },
+    "lab:16": {
+      "kind": "lab",
+      "id": "16",
+      "title": "Feature Deconfounder for Biased Image Data",
+      "difficulty": "hard",
+      "category": "Feature Deconfounding",
+      "url": "https://www.deep-ml.com/labs/16",
+      "path": "labs/0016-feature-deconfounder-for-biased-image-data",
+      "first_solved_at": "2026-12-05T14:53:00.340Z",
+      "last_pushed_at": "2026-12-05T14:53:00.340Z",
+      "language": "python",
+      "lines": 68
     }
   }
 }
