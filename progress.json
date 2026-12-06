@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:20:49.113Z",
+  "generated_at": "2026-12-06T17:24:32.466Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -706,6 +706,17 @@
       "path": "math/0065-speculative-speedup-as-a-geometric-series",
       "first_solved_at": "2026-12-06T17:20:48.104Z",
       "last_pushed_at": "2026-12-06T17:20:48.104Z"
+    },
+    "math:66": {
+      "kind": "math",
+      "id": "66",
+      "title": "Online Softmax: Running Max and Correction",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/66",
+      "path": "math/0066-online-softmax-running-max-and-correction",
+      "first_solved_at": "2026-12-06T17:24:30.756Z",
+      "last_pushed_at": "2026-12-06T17:24:30.756Z"
     }
   }
 }

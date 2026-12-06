@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**60** solved · 0 problems · 22 labs · 37 math · 1 intuition
+**61** solved · 0 problems · 22 labs · 38 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,6 +58,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Loss of Plasticity: Dormant Units and Continual Backprop](https://www.deep-ml.com/math-problems/270) | medium | 2026-12-03 | [solution](math/0270-loss-of-plasticity-dormant-units-and-continual-backprop) |
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-11-08 | [solution](math/0042-margins-and-soft-margin-svms) |
 | [Model Soups and Mixture Search: Averaging Checkpoints That Share a Start](https://www.deep-ml.com/math-problems/261) | medium | 2026-12-04 | [solution](math/0261-model-soups-and-mixture-search-averaging-checkpoints-that-share-a-start) |
+| [Online Softmax: Running Max and Correction](https://www.deep-ml.com/math-problems/66) | medium | 2026-12-06 | [solution](math/0066-online-softmax-running-max-and-correction) |
 | [Over-Smoothing: Message Passing as a Low-Pass Filter](https://www.deep-ml.com/math-problems/191) | medium | 2026-11-22 | [solution](math/0191-over-smoothing-message-passing-as-a-low-pass-filter) |
 | [PPO Clipped Surrogate Objective](https://www.deep-ml.com/math-problems/53) | medium | 2026-11-08 | [solution](math/0053-ppo-clipped-surrogate-objective) |
 | [Quantized KV: Scale, Zero-Point, and Extra Bytes](https://www.deep-ml.com/math-problems/69) | medium | 2026-12-04 | [solution](math/0069-quantized-kv-scale-zero-point-and-extra-bytes) |
