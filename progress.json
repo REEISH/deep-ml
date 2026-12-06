@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:21:44.443Z",
+  "generated_at": "2026-12-06T16:58:35.753Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -684,6 +684,17 @@
       "path": "math/0067-pagedattention-internal-fragmentation",
       "first_solved_at": "2026-12-06T16:21:43.656Z",
       "last_pushed_at": "2026-12-06T16:21:43.656Z"
+    },
+    "math:68": {
+      "kind": "math",
+      "id": "68",
+      "title": "Prefix-Cache Hit Rate and TTFT",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/68",
+      "path": "math/0068-prefix-cache-hit-rate-and-ttft",
+      "first_solved_at": "2026-12-06T16:58:35.134Z",
+      "last_pushed_at": "2026-12-06T16:58:35.134Z"
     }
   }
 }
