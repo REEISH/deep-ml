@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:58:35.753Z",
+  "generated_at": "2026-12-06T17:20:49.113Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -695,6 +695,17 @@
       "path": "math/0068-prefix-cache-hit-rate-and-ttft",
       "first_solved_at": "2026-12-06T16:58:35.134Z",
       "last_pushed_at": "2026-12-06T16:58:35.134Z"
+    },
+    "math:65": {
+      "kind": "math",
+      "id": "65",
+      "title": "Speculative Speedup as a Geometric Series",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/65",
+      "path": "math/0065-speculative-speedup-as-a-geometric-series",
+      "first_solved_at": "2026-12-06T17:20:48.104Z",
+      "last_pushed_at": "2026-12-06T17:20:48.104Z"
     }
   }
 }
