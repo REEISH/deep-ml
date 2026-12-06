@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:18:11.150Z",
+  "generated_at": "2026-12-06T16:21:44.443Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -673,6 +673,17 @@
       "last_pushed_at": "2026-12-05T15:18:10.192Z",
       "language": "python",
       "lines": 216
+    },
+    "math:67": {
+      "kind": "math",
+      "id": "67",
+      "title": "PagedAttention Internal Fragmentation",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/67",
+      "path": "math/0067-pagedattention-internal-fragmentation",
+      "first_solved_at": "2026-12-06T16:21:43.656Z",
+      "last_pushed_at": "2026-12-06T16:21:43.656Z"
     }
   }
 }
