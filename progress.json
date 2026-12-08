@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:24:21.856Z",
+  "generated_at": "2026-12-08T09:29:13.579Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -828,6 +828,19 @@
       "path": "math/0209-term-rewriting-termination-confluence-and-fixed-points",
       "first_solved_at": "2026-12-08T09:24:20.931Z",
       "last_pushed_at": "2026-12-08T09:24:20.931Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-08T09:29:12.563Z",
+      "last_pushed_at": "2026-12-08T09:29:12.563Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
