@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:24:32.466Z",
+  "generated_at": "2026-12-08T07:11:28.030Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -717,6 +717,19 @@
       "path": "math/0066-online-softmax-running-max-and-correction",
       "first_solved_at": "2026-12-06T17:24:30.756Z",
       "last_pushed_at": "2026-12-06T17:24:30.756Z"
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-08T07:11:26.819Z",
+      "last_pushed_at": "2026-12-08T07:11:26.819Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
