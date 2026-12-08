@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:32:42.209Z",
+  "generated_at": "2026-12-08T15:46:14.329Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -930,6 +930,17 @@
       "last_pushed_at": "2026-12-08T11:32:41.557Z",
       "language": "python",
       "lines": 10
+    },
+    "math:567": {
+      "kind": "math",
+      "id": "567",
+      "title": "Gaussian Filtering: Separability, Sigma Versus Kernel Size, and the Cost of Two 1-D Passes",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/math-problems/567",
+      "path": "math/0567-gaussian-filtering-separability-sigma-versus-kernel-size-and-the-cost-of-two-1-d-passes",
+      "first_solved_at": "2026-12-08T15:46:13.382Z",
+      "last_pushed_at": "2026-12-08T15:46:13.382Z"
     }
   }
 }
