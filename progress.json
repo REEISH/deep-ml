@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:32:41.336Z",
+  "generated_at": "2026-12-08T08:49:22.133Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -782,6 +782,19 @@
       "last_pushed_at": "2026-12-08T07:32:40.371Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:small-change-big-matrix": {
+      "kind": "intuition",
+      "id": "small-change-big-matrix",
+      "title": "A small change to a big matrix",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/small-change-big-matrix",
+      "path": "intuition/small-change-big-matrix-a-small-change-to-a-big-matrix",
+      "first_solved_at": "2026-12-08T08:49:21.219Z",
+      "last_pushed_at": "2026-12-08T08:49:21.219Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
