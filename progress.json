@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:37:20.606Z",
+  "generated_at": "2026-12-08T09:53:35.937Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -880,6 +880,17 @@
       "last_pushed_at": "2026-12-08T09:37:19.695Z",
       "language": "python",
       "lines": 9
+    },
+    "math:566": {
+      "kind": "math",
+      "id": "566",
+      "title": "Sampling and Aliasing: Why You Blur Before You Downsample",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/math-problems/566",
+      "path": "math/0566-sampling-and-aliasing-why-you-blur-before-you-downsample",
+      "first_solved_at": "2026-12-08T09:53:35.213Z",
+      "last_pushed_at": "2026-12-08T09:53:35.213Z"
     }
   }
 }

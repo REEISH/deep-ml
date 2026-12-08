@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**74** solved · 0 problems · 22 labs · 41 math · 11 intuition
+**75** solved · 0 problems · 22 labs · 42 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -65,6 +65,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Walks, PageRank and the Stationary Distribution](https://www.deep-ml.com/math-problems/188) | medium | 2026-11-04 | [solution](math/0188-random-walks-pagerank-and-the-stationary-distribution) |
 | [Replay Budgets: Reservoirs, Rings and the Mixing Fraction](https://www.deep-ml.com/math-problems/267) | medium | 2026-12-03 | [solution](math/0267-replay-budgets-reservoirs-rings-and-the-mixing-fraction) |
 | [Roofline: Time is the Max of Bytes/BW and FLOPs/Peak](https://www.deep-ml.com/math-problems/64) | medium | 2026-11-08 | [solution](math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak) |
+| [Sampling and Aliasing: Why You Blur Before You Downsample](https://www.deep-ml.com/math-problems/566) | medium | 2026-12-08 | [solution](math/0566-sampling-and-aliasing-why-you-blur-before-you-downsample) |
 | [Speculative Speedup as a Geometric Series](https://www.deep-ml.com/math-problems/65) | medium | 2026-12-06 | [solution](math/0065-speculative-speedup-as-a-geometric-series) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-11-03 | [solution](math/0027-statistical-inference) |
 | [Term Rewriting: Termination, Confluence and Fixed Points](https://www.deep-ml.com/math-problems/209) | medium | 2026-12-08 | [solution](math/0209-term-rewriting-termination-confluence-and-fixed-points) |
