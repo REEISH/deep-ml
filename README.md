@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**75** solved · 0 problems · 22 labs · 42 math · 11 intuition
+**76** solved · 0 problems · 22 labs · 42 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -87,6 +87,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [A small change to a big matrix](https://www.deep-ml.com/intuition/small-change-big-matrix) | easy | 2026-12-08 | [solution](intuition/small-change-big-matrix-a-small-change-to-a-big-matrix) |
+| [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-08 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-08 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-08 | [solution](intuition/fair-share-fair-share) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-08 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:53:35.937Z",
+  "generated_at": "2026-12-08T11:14:05.630Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -891,6 +891,19 @@
       "path": "math/0566-sampling-and-aliasing-why-you-blur-before-you-downsample",
       "first_solved_at": "2026-12-08T09:53:35.213Z",
       "last_pushed_at": "2026-12-08T09:53:35.213Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-08T11:14:04.943Z",
+      "last_pushed_at": "2026-12-08T11:14:04.943Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
