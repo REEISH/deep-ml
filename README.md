@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**72** solved · 0 problems · 22 labs · 41 math · 9 intuition
+**73** solved · 0 problems · 22 labs · 41 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -89,6 +89,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-08 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-08 | [solution](intuition/fair-share-fair-share) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-08 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
+| [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-08 | [solution](intuition/how-spread-out-how-spread-out) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-08 | [solution](intuition/match-score-match-score) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-08 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-08 | [solution](intuition/line-of-best-fit-through-the-cloud) |
