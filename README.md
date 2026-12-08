@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**69** solved · 0 problems · 22 labs · 40 math · 7 intuition
+**70** solved · 0 problems · 22 labs · 41 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -67,6 +67,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Roofline: Time is the Max of Bytes/BW and FLOPs/Peak](https://www.deep-ml.com/math-problems/64) | medium | 2026-11-08 | [solution](math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak) |
 | [Speculative Speedup as a Geometric Series](https://www.deep-ml.com/math-problems/65) | medium | 2026-12-06 | [solution](math/0065-speculative-speedup-as-a-geometric-series) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-11-03 | [solution](math/0027-statistical-inference) |
+| [Term Rewriting: Termination, Confluence and Fixed Points](https://www.deep-ml.com/math-problems/209) | medium | 2026-12-08 | [solution](math/0209-term-rewriting-termination-confluence-and-fixed-points) |
 | [The EM Algorithm](https://www.deep-ml.com/math-problems/41) | medium | 2026-11-03 | [solution](math/0041-the-em-algorithm) |
 | [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-11-06 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
 | [The Gaussian Mechanism for (ε, δ)-Differential Privacy](https://www.deep-ml.com/math-problems/71) | medium | 2026-12-04 | [solution](math/0071-the-gaussian-mechanism-for-differential-privacy) |

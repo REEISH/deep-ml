@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:02:36.840Z",
+  "generated_at": "2026-12-08T09:24:21.856Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -817,6 +817,17 @@
       "path": "math/0115-boosting-learning-slowly-from-residuals",
       "first_solved_at": "2026-12-08T09:02:35.816Z",
       "last_pushed_at": "2026-12-08T09:02:35.816Z"
+    },
+    "math:209": {
+      "kind": "math",
+      "id": "209",
+      "title": "Term Rewriting: Termination, Confluence and Fixed Points",
+      "difficulty": "medium",
+      "category": "ML Compilers",
+      "url": "https://www.deep-ml.com/math-problems/209",
+      "path": "math/0209-term-rewriting-termination-confluence-and-fixed-points",
+      "first_solved_at": "2026-12-08T09:24:20.931Z",
+      "last_pushed_at": "2026-12-08T09:24:20.931Z"
     }
   }
 }
