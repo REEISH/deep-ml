@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**68** solved · 0 problems · 22 labs · 39 math · 7 intuition
+**69** solved · 0 problems · 22 labs · 40 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Weisfeiler-Lehman Test and What Message Passing Cannot Distinguish](https://www.deep-ml.com/math-problems/192) | medium | 2026-11-22 | [solution](math/0192-the-weisfeiler-lehman-test-and-what-message-passing-cannot-distinguish) |
 | [Word2Vec Negative Sampling Objective](https://www.deep-ml.com/math-problems/147) | medium | 2026-11-22 | [solution](math/0147-word2vec-negative-sampling-objective) |
 | [Bagging, Variance Reduction and Random Forests](https://www.deep-ml.com/math-problems/114) | hard | 2026-12-08 | [solution](math/0114-bagging-variance-reduction-and-random-forests) |
+| [Boosting: Learning Slowly from Residuals](https://www.deep-ml.com/math-problems/115) | hard | 2026-12-08 | [solution](math/0115-boosting-learning-slowly-from-residuals) |
 | [DPO as Closed-Form KL-Constrained RL](https://www.deep-ml.com/math-problems/52) | hard | 2026-12-03 | [solution](math/0052-dpo-as-closed-form-kl-constrained-rl) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-05 | [solution](math/0118-interpolation-and-double-descent) |
 | [Probabilistic Models](https://www.deep-ml.com/math-problems/29) | hard | 2026-11-03 | [solution](math/0029-probabilistic-models) |
