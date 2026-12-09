@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:55:53.931Z",
+  "generated_at": "2026-12-09T07:14:57.277Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -954,6 +954,17 @@
       "last_pushed_at": "2026-12-08T15:55:53.101Z",
       "language": "python",
       "lines": 15
+    },
+    "math:330": {
+      "kind": "math",
+      "id": "330",
+      "title": "Sizing a CUDA Launch: Ceiling Division, Idle Threads and Grid-Stride Loops",
+      "difficulty": "easy",
+      "category": "GPU Programming",
+      "url": "https://www.deep-ml.com/math-problems/330",
+      "path": "math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops",
+      "first_solved_at": "2026-12-09T07:14:56.305Z",
+      "last_pushed_at": "2026-12-09T07:14:56.305Z"
     }
   }
 }
