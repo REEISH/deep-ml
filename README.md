@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**83** solved · 0 problems · 22 labs · 44 math · 17 intuition
+**84** solved · 0 problems · 22 labs · 44 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -97,6 +97,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-08 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-08 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-08 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
+| [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-17 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-08 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-08 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-17 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
