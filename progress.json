@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:14:57.277Z",
+  "generated_at": "2026-12-17T09:37:20.296Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -965,6 +965,19 @@
       "path": "math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops",
       "first_solved_at": "2026-12-09T07:14:56.305Z",
       "last_pushed_at": "2026-12-09T07:14:56.305Z"
+    },
+    "intuition:better-than-average": {
+      "kind": "intuition",
+      "id": "better-than-average",
+      "title": "Better than guessing the average?",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/better-than-average",
+      "path": "intuition/better-than-average-better-than-guessing-the-average",
+      "first_solved_at": "2026-12-17T09:37:18.425Z",
+      "last_pushed_at": "2026-12-17T09:37:18.425Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
