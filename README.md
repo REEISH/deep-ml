@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**85** solved · 0 problems · 22 labs · 44 math · 19 intuition
+**86** solved · 0 problems · 22 labs · 45 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -60,6 +60,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Loss of Plasticity: Dormant Units and Continual Backprop](https://www.deep-ml.com/math-problems/270) | medium | 2026-12-03 | [solution](math/0270-loss-of-plasticity-dormant-units-and-continual-backprop) |
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-11-08 | [solution](math/0042-margins-and-soft-margin-svms) |
 | [Model Soups and Mixture Search: Averaging Checkpoints That Share a Start](https://www.deep-ml.com/math-problems/261) | medium | 2026-12-04 | [solution](math/0261-model-soups-and-mixture-search-averaging-checkpoints-that-share-a-start) |
+| [Naive Bayes and the Conditional Independence Assumption](https://www.deep-ml.com/math-problems/106) | medium | 2026-12-17 | [solution](math/0106-naive-bayes-and-the-conditional-independence-assumption) |
 | [Online Softmax: Running Max and Correction](https://www.deep-ml.com/math-problems/66) | medium | 2026-12-06 | [solution](math/0066-online-softmax-running-max-and-correction) |
 | [Over-Smoothing: Message Passing as a Low-Pass Filter](https://www.deep-ml.com/math-problems/191) | medium | 2026-11-22 | [solution](math/0191-over-smoothing-message-passing-as-a-low-pass-filter) |
 | [PPO Clipped Surrogate Objective](https://www.deep-ml.com/math-problems/53) | medium | 2026-11-08 | [solution](math/0053-ppo-clipped-surrogate-objective) |

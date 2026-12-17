@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:58:23.040Z",
+  "generated_at": "2026-12-17T14:06:44.822Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -1017,6 +1017,17 @@
       "last_pushed_at": "2026-12-17T13:58:21.975Z",
       "language": "python",
       "lines": 9
+    },
+    "math:106": {
+      "kind": "math",
+      "id": "106",
+      "title": "Naive Bayes and the Conditional Independence Assumption",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/106",
+      "path": "math/0106-naive-bayes-and-the-conditional-independence-assumption",
+      "first_solved_at": "2026-12-17T14:06:43.569Z",
+      "last_pushed_at": "2026-12-17T14:06:43.569Z"
     }
   }
 }
