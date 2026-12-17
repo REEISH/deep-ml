@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:06:44.822Z",
+  "generated_at": "2026-12-17T15:53:57.355Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -1028,6 +1028,19 @@
       "path": "math/0106-naive-bayes-and-the-conditional-independence-assumption",
       "first_solved_at": "2026-12-17T14:06:43.569Z",
       "last_pushed_at": "2026-12-17T14:06:43.569Z"
+    },
+    "intuition:two-pizza-shops": {
+      "kind": "intuition",
+      "id": "two-pizza-shops",
+      "title": "Two pizza shops",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/two-pizza-shops",
+      "path": "intuition/two-pizza-shops-two-pizza-shops",
+      "first_solved_at": "2026-12-17T15:53:56.065Z",
+      "last_pushed_at": "2026-12-17T15:53:56.065Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
