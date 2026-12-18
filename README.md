@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**89** solved · 0 problems · 22 labs · 45 math · 22 intuition
+**90** solved · 0 problems · 22 labs · 45 math · 23 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -98,6 +98,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-08 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-08 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-08 | [solution](intuition/how-spread-out-how-spread-out) |
+| [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-18 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-08 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-17 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-17 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
