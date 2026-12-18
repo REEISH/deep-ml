@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**88** solved · 0 problems · 22 labs · 45 math · 21 intuition
+**89** solved · 0 problems · 22 labs · 45 math · 22 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -93,6 +93,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-08 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-08 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-17 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
+| [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-18 | [solution](intuition/move-together-do-they-move-together) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-08 | [solution](intuition/fair-share-fair-share) |
 | [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-08 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-08 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |

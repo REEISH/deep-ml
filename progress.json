@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:12:04.414Z",
+  "generated_at": "2026-12-18T09:23:28.679Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -1052,6 +1052,19 @@
       "path": "intuition/fair-price-is-the-bet-worth-it",
       "first_solved_at": "2026-12-17T16:12:03.242Z",
       "last_pushed_at": "2026-12-17T16:12:03.242Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:move-together": {
+      "kind": "intuition",
+      "id": "move-together",
+      "title": "Do they move together?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/move-together",
+      "path": "intuition/move-together-do-they-move-together",
+      "first_solved_at": "2026-12-18T09:23:27.092Z",
+      "last_pushed_at": "2026-12-18T09:23:27.092Z",
       "language": "python",
       "lines": 9
     }
