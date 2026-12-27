@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**91** solved · 0 problems · 22 labs · 45 math · 24 intuition
+**92** solved · 0 problems · 22 labs · 45 math · 25 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -103,6 +103,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-17 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-17 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-08 | [solution](intuition/match-score-match-score) |
+| [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2026-12-27 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-08 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-17 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-17 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
