@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**90** solved · 0 problems · 22 labs · 45 math · 23 intuition
+**91** solved · 0 problems · 22 labs · 45 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -112,6 +112,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-08 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-08 | [solution](intuition/who-did-better-who-did-better) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-01 | [solution](intuition/whos-to-blame-who-s-to-blame) |
+| [Zoom in](https://www.deep-ml.com/intuition/zoom-in) | easy | 2026-12-27 | [solution](intuition/zoom-in-zoom-in) |
 
 ---
 
